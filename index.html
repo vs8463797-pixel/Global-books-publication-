@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Book Publication | Premium Remote Work</title>
+
+<!-- Fixed Premium Fonts & Icons Links -->
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com">
+
+<!-- Premium Dynamic Multi-Color Styling -->
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* Glassmorphism Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background: #ffffff;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.logo h2{
+    font-size:26px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff007a, #7928ca);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a{
+    color: #333;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+    font-size: 15px;
+    transition: .3s;
+}
+
+nav a:hover{
+    color: #7928ca;
+}
+
+/* Festival Gradient Hero Section */
+.hero{
+    height:75vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background: linear-gradient(135deg, #1565c0, #42a5f5, #7928ca);
+    color:#fff;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+    font-weight: 800;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.hero h1 span {
+    color: #ffd700;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+    opacity: 0.95;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#ff9800;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+    margin:10px;
+    box-shadow: 0 5px 15px rgba(255,152,0,0.3);
+}
+
+.btn:hover{
+    background:#fb8c00;
+    transform:scale(1.05);
+}
+
+section{
+    padding:70px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+    color:#0d47a1;
+    font-weight: 700;
+}
+
+/* Dynamic Color-Coded Cards Grid */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    padding:35px 30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    text-align:center;
+    color: #fff;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Separate Color Schemes for Projects */
+.card-1 { background: linear-gradient(135deg, #00b4db, #0083b0); }
+.card-2 { background: linear-gradient(135deg, #7928ca, #ff007a); }
+.card-3 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+
+.card h3{
+    margin-bottom:15px;
+    font-size:22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card h4{
+    margin-bottom:15px;
+    font-size: 32px;
+    color: #ffd700;
+    font-weight: 800;
+}
+
+.card p{
+    margin:10px 0;
+    font-size: 16px;
+    border-bottom: 1px dashed rgba(255,255,255,0.2);
+    padding-bottom: 8px;
+}
+.card p:last-child { border-bottom: none; }
+
+/* White Cards for Benefits & Reviews */
+.card-white {
+    background: #fff;
+    color: #333;
+}
+.card-white i{
+    font-size:45px;
+    margin-bottom:15px;
+}
+.icon-pink { color: #ff007a; }
+.icon-orange { color: #ff9800; }
+.icon-blue { color: #1565c0; }
+.icon-purple { color: #7928ca; }
+
+/* Elegant Form Container */
+#apply {
+    background: #edf2f7;
+}
+
+form{
+    max-width:650px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-top: 5px solid #7928ca;
+    position: relative;
+}
+
+form input,
+form textarea,
+form select{
+    padding:15px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    outline:none;
+    background: #fdfdfd;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus{
+    border-color: #7928ca;
+    box-shadow: 0 0 8px rgba(121,40,202,0.2);
+}
+
+form textarea{
+    height:100px;
+    resize:none;
+}
+
+form button{
+    padding:16px;
+    background: linear-gradient(135deg, #7928ca, #ff007a);
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight: 600;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow: 0 5px 15px rgba(121,40,202,0.3);
+}
+
+form button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(121,40,202,0.5);
+}
+
+/* Beautiful Animated Success Overlay Box */
+.success-box {
+    display: none;
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #ffffff;
+    border-radius: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 10;
+    animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+.success-box i {
+    font-size: 70px;
+    color: #25D366;
+    margin-bottom: 20px;
+    animation: scaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.success-box h4 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.success-box p {
+    color: #666;
+    font-size: 16px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; } to { opacity: 1; }
+}
+@keyframes scaleUp {
+    from { transform: scale(0); } to { transform: scale(1); }
+}
+
+/* FAQ Boxes */
+.faq-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    border-left: 4px solid #00b4db;
+}
+
+.faq h3{
+    color: #0d47a1;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* Fixed Working WhatsApp Support Buttons */
+#contact .btn-wa {
+    background: #25D366;
+    box-shadow: 0 5px 15px rgba(37,211,102,0.3);
+}
+#contact .btn-wa:hover {
+    background: #20ba5a;
+}
+
+#contact .btn-channel {
+    background: #0088cc;
+    box-shadow: 0 5px 15px rgba(0,136,204,0.3);
+}
+#contact .btn-channel:hover {
+    background: #0077b3;
+}
+
+footer{
+    background:#0d47a1;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-size: 14px;
+}
+
+/* Mobile Friendly Optimization */
+@media(max-width:768px){
+    header{ flex-direction:column; padding: 15px; }
+    nav{ margin-top:15px; }
+    nav a{ display:inline-block; margin: 5px 10px; }
+    .hero h1{ font-size:32px; }
+    .hero p{ font-size:18px; }
+    section{ padding: 40px 5%; }
+    section h2 { font-size:26px; }
+    form { padding: 25px 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<h2>Global Book Publication</h2>
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#projects">Projects</a>
+<a href="#apply">Apply</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>English Hand Writing <span>Work From Home</span></h1>
+<p>Part Time & Full Time Premium Earnings</p>
+<a href="#apply" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section class="about">
+<h2>Job Details</h2>
+<p>
+Welcome to India's premium remote writing network. Choose a highly profitable package plan below, fill the dynamic registration form, and start writing right from your home. Secure weekly and monthly payouts guaranteed.
+</p>
+</section>
+
+<section id="projects">
+<h2>Project Plans</h2>
+<div class="cards">
+<div class="card card-1">
+<h3>Project 1</h3>
+<h4>50 Pages</h4>
+<p><strong>Duration :</strong> 7 Days</p>
+<p><strong>Salary :</strong> ₹25,000</p>
+<p><strong>Registration :</strong> ₹499</p>
+</div>
+<div class="card card-2">
+<h3>Project 2</h3>
+<h4>90 Pages</h4>
+<p><strong>Duration :</strong> 10 Days</p>
+<p><strong>Salary :</strong> ₹30,000</p>
+<p><strong>Registration :</strong> ₹550</p>
+</div>
+<div class="card card-3">
+<h3>Project 3</h3>
+<h4>120 Pages</h4>
+<p><strong>Duration :</strong> 15 Days</p>
+<p><strong>Salary :</strong> ₹35,000</p>
+<p><strong>Registration :</strong> ₹699</p>
+</div>
+</div>
+</section>
+
+<section id="apply">
+<h2>Registration Form</h2>
+<form id="jobForm" onsubmit="sendFormData(event)">
+  <!-- सेट की गई आपकी सीक्रेट एक्सेस की (Web3Forms) -->
+  <input type="hidden" name="access_key" value="8a0ce307-fc45-4dbe-8e18-c841bdee4dea">
+  <input type="hidden" name="subject" value="New Handwriting Job Profile Submitted">
+
+  <input type="text" id="name" name="Candidate_Name" placeholder="Candidate Full Name" required>
+  <input type="text" id="father" name="Father_or_Husband_Name" placeholder="Father or Husband Name" required>
+  <select id="project" name="Selected_Project">
+    <option>Project 1 (50 Pages)</option>
+    <option>Project 2 (90 Pages)</option>
+    <option>Project 3 (120 Pages)</option>
+  </select>
+  <input type="tel" id="mobile" name="WhatsApp_Number" placeholder="WhatsApp Mobile Number" required>
+  <textarea id="address" name="Full_Address" placeholder="Complete Current Address for Book Delivery"></textarea>
+  <input type="text" id="pincode" name="Pin_Code" placeholder="Pin Code">
+  <input type="text" id="state" name="State" placeholder="State">
+  <input type="text" id="district" name="District" placeholder="District">
+  <input type="text" id="landmark" name="Landmark" placeholder="Nearest Landmark">
+  
+  <button type="submit" id="submitBtn">Submit Application <i class="fa-solid fa-paper-plane"></i></button>
+
+  <!-- Green Done Mark Overlay UI Block -->
+  <div class="success-box" id="successBox">
+      <i class="fa-solid fa-circle-check"></i>
+      <h4>Application Done!</h4>
+      <p>Your details have been successfully received.<br>Our manager will contact you shortly.</p>
+  </div>
+</form>
+</section>
+
+<section class="benefits">
+<h2>Company Benefits</h2>
+<div class="cards">
+<div class="card card-white">
+<i class="fa-solid fa-house icon-pink"></i>
+<h3>Work From Home</h3>
